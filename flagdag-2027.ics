@@ -9,6 +9,7 @@ UID:hkskhf-flagdag-20270905@akos2027
 DTSTART;VALUE=DATE:20270905
 DTEND;VALUE=DATE:20270906
 SUMMARY:HKSKHF Flagdag
+DESCRIPTION:Link til PDF version af AKOS: https://mortenpedersendk.github.io/HKSKHFAkos/AKOS2027.pdf
 LOCATION:Panser- & Artillerimuseum\, Industrivej 18\, 6840 Oksbøl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
