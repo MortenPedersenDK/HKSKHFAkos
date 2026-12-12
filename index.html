@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="da">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="theme-color" content="#183f59">
+	<title>AKOS 2027 | Kalenderfiler</title>
+	<style>
+		:root {
+			color-scheme: light;
+			--ink: #172b32;
+			--muted: #52656a;
+			--paper: #f3f6f2;
+			--white: #fff;
+			--blue: #183f59;
+			--green: #176f43;
+			--yellow: #f0cf43;
+			--line: #d3ddd7;
+		}
+
+		* { box-sizing: border-box; }
+
+		body {
+			margin: 0;
+			background: var(--paper);
+			color: var(--ink);
+			font-family: "Avenir Next", Avenir, "Trebuchet MS", sans-serif;
+			line-height: 1.5;
+		}
+
+		.masthead {
+			border-bottom: 5px solid var(--yellow);
+			background: var(--blue);
+			color: var(--white);
+		}
+
+		.masthead-inner,
+		main {
+			width: min(100% - 40px, 900px);
+			margin-inline: auto;
+		}
+
+		.masthead-inner { padding: 38px 0 32px; }
+
+		.eyebrow {
+			margin: 0 0 8px;
+			color: #d3e2e8;
+			font-size: 0.8rem;
+			font-weight: 700;
+			text-transform: uppercase;
+		}
+
+		h1 {
+			max-width: 700px;
+			margin: 0;
+			font-family: Georgia, "Times New Roman", serif;
+			font-size: 3.1rem;
+			font-weight: 500;
+			line-height: 1.05;
+		}
+
+		.intro {
+			max-width: 600px;
+			margin: 14px 0 0;
+			color: #e2ebed;
+		}
+
+		main { padding: 28px 0 52px; }
+
+		.group { margin: 0 0 32px; }
+
+		.group h2 {
+			display: flex;
+			align-items: center;
+			gap: 11px;
+			margin: 0;
+			padding: 0 0 10px;
+			border-bottom: 2px solid var(--ink);
+			font-family: Georgia, "Times New Roman", serif;
+			font-size: 1.45rem;
+			font-weight: 500;
+		}
+
+		.group h2::before {
+			width: 10px;
+			height: 22px;
+			background: var(--yellow);
+			content: "";
+		}
+
+		.group--green h2::before { background: var(--green); }
+		.group--special h2::before { background: #d66b32; }
+
+		.events {
+			margin: 0;
+			padding: 0;
+			list-style: none;
+		}
+
+		.event {
+			display: grid;
+			grid-template-columns: minmax(0, 1fr) auto;
+			align-items: center;
+			gap: 18px;
+			min-height: 68px;
+			padding: 12px 4px;
+			border-bottom: 1px solid var(--line);
+		}
+
+		.event-name { margin: 0; font-weight: 700; }
+		.event-date { margin: 2px 0 0; color: var(--muted); font-size: 0.92rem; }
+
+		.event-link {
+			display: inline-flex;
+			min-height: 40px;
+			align-items: center;
+			justify-content: center;
+			padding: 8px 13px;
+			border: 1px solid var(--blue);
+			color: var(--blue);
+			font-size: 0.88rem;
+			font-weight: 700;
+			text-decoration: none;
+			white-space: nowrap;
+		}
+
+		.event-link:hover,
+		.event-link:focus-visible {
+			background: var(--blue);
+			color: var(--white);
+		}
+
+		.event-link:focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; }
+
+		footer {
+			padding: 18px 0;
+			border-top: 1px solid var(--line);
+			color: var(--muted);
+			font-size: 0.86rem;
+		}
+
+		@media (max-width: 540px) {
+			.masthead-inner,
+			main { width: min(100% - 28px, 900px); }
+
+			.masthead-inner { padding: 30px 0 26px; }
+			h1 { font-size: 2.25rem; }
+
+			.event { grid-template-columns: minmax(0, 1fr); gap: 9px; }
+			.event-link { justify-self: start; }
+		}
+	</style>
+</head>
+<body>
+	<header class="masthead">
+		<div class="masthead-inner">
+			<p class="eyebrow">Pansermuseet · HKSKHF</p>
+			<h1>AKOS 2027<br>Kalenderfiler</h1>
+			<p class="intro">Vælg en aktivitet for at hente kalenderfilen. Datoer uden angivet gentagelse er enkeltstående arrangementer.</p>
+		</div>
+	</header>
+
+	<main>
+		<section class="group" aria-labelledby="arbejdsdag-heading">
+			<h2 id="arbejdsdag-heading">Arbejdsdag</h2>
+			<ul class="events">
+				<li class="event">
+					<div>
+						<p class="event-name">HKSKHF Arbejdsdag</p>
+						<p class="event-date">9. januar–4. december · 20 arbejdsdage i gentagende serier</p>
+					</div>
+					<a class="event-link" href="arbejdsdag-2027.ics">Til kalender</a>
+				</li>
+			</ul>
+		</section>
+
+		<section class="group" aria-labelledby="aktivitetsdag-heading">
+			<h2 id="aktivitetsdag-heading">Aktivitetsdag</h2>
+			<ul class="events">
+				<li class="event">
+					<div>
+						<p class="event-name">HKSKHF Aktivitetsdag</p>
+						<p class="event-date">17. februar</p>
+					</div>
+					<a class="event-link" href="aktivitetsdag-2027-02-17.ics">Til kalender</a>
+				</li>
+				<li class="event">
+					<div>
+						<p class="event-name">HKSKHF Aktivitetsdag</p>
+						<p class="event-date">14. juli–11. august · ugentligt</p>
+					</div>
+					<a class="event-link" href="aktivitetsdag-2027-07-14-08-11.ics">Til kalender</a>
+				</li>
+				<li class="event">
+					<div>
+						<p class="event-name">HKSKHF Aktivitetsdag</p>
+						<p class="event-date">20. oktober</p>
+					</div>
+					<a class="event-link" href="aktivitetsdag-2027-10-20.ics">Til kalender</a>
+				</li>
+			</ul>
+		</section>
+
+		<section class="group group--green" aria-labelledby="green-heading">
+			<h2 id="green-heading">Grønmarkerede aktiviteter</h2>
+			<ul class="events">
+				<li class="event">
+					<div>
+						<p class="event-name">Besøgsdag Oksbøl Kaserne</p>
+						<p class="event-date">10. april</p>
+					</div>
+					<a class="event-link" href="besoegsdag-oksboel-kaserne-2027.ics">Til kalender</a>
+				</li>
+				<li class="event">
+					<div>
+						<p class="event-name">Royal Run Haderslev</p>
+						<p class="event-date">17. maj</p>
+					</div>
+					<a class="event-link" href="royal-run-haderslev-2027.ics">Til kalender</a>
+				</li>
+				<li class="event">
+					<div>
+						<p class="event-name">Vejers Strand</p>
+						<p class="event-date">21.–22. juli</p>
+					</div>
+					<a class="event-link" href="vejers-strand-2027.ics">Til kalender</a>
+				</li>
+				<li class="event">
+					<div>
+						<p class="event-name">Newel By Night</p>
+						<p class="event-date">29. juli</p>
+					</div>
+					<a class="event-link" href="newel-by-night-2027.ics">Til kalender</a>
+				</li>
+				<li class="event">
+					<div>
+						<p class="event-name">Flagdag</p>
+						<p class="event-date">5. september</p>
+					</div>
+					<a class="event-link" href="flagdag-2027.ics">Til kalender</a>
+				</li>
+			</ul>
+		</section>
+
+		<section class="group group--special" aria-labelledby="special-heading">
+			<h2 id="special-heading">Særlige arrangementer</h2>
+			<ul class="events">
+				<li class="event">
+					<div>
+						<p class="event-name">Generalforsamling HKSKHF</p>
+						<p class="event-date">6. marts</p>
+					</div>
+					<a class="event-link" href="generalforsamling-hkskhf-2027.ics">Til kalender</a>
+				</li>
+				<li class="event">
+					<div>
+						<p class="event-name">Pansertræf HKSKHF</p>
+						<p class="event-date">25.–27. juni</p>
+					</div>
+					<a class="event-link" href="pansertraef-hkskhf-2027.ics">Til kalender</a>
+				</li>
+			</ul>
+		</section>
+
+		<footer>Alle kalenderposter er heldagsbegivenheder, da AKOS 2027 ikke angiver tidspunkter.</footer>
+	</main>
+</body>
+</html>
