@@ -11,7 +11,7 @@ DTEND;VALUE=DATE:20270502
 RRULE:FREQ=WEEKLY;INTERVAL=2;UNTIL=20270612
 EXDATE;VALUE=DATE:20270515
 SUMMARY:HKSKHF Arbejdsdag
-DESCRIPTION:Link til PDF version af AKOS: https://mortenpedersendk.github.io/HKSKHFAkos/AKOS2027.pdf
+DESCRIPTION:Se hele AKOS her: https://mortenpedersendk.github.io/HKSKHFAkos
 LOCATION:Panser- & Artillerimuseum\, Industrivej 18\, 6840 Oksbøl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
